@@ -1,0 +1,6 @@
+export { LinearScale, linearScale } from './linear.js'
+export { LogScale, logScale } from './log.js'
+export { TimeScale, timeScale } from './time.js'
+export { BandScale, bandScale } from './band.js'
+export { OrdinalScale, ordinalScale } from './ordinal.js'
+export { PointScale, pointScale } from './point.js'
